@@ -36,6 +36,8 @@ npm install @bsv/sdk
 Here's a simple example of using the SDK to create and sign a transaction:
 
 ```javascript
+Use Husky PassKey (current development) or
+
 import { PrivateKey, P2PKH, Transaction, ARC } from '@bsv/sdk'
 
 const privKey = PrivateKey.fromWif('L5EY1SbTvvPNSdCYQe1EJHfXCBBT4PmnF6CDbzCm9iifZptUvDGB')
